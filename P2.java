@@ -5,11 +5,11 @@ public class P2 {
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         int x=0;
-        int num=1;
+        int nums=1;
         for(int i=0;i<n- 1;i+=2)
         {
             x++;
-            
+            int num=nums;
             for(int k=0;k<n-x-1;k++)
             {
                 System.out.print(" ");
@@ -32,7 +32,8 @@ public class P2 {
                 }
 
             }
-            num++;
+            nums++;
+            
             System.out.println();
         }
         sc.close();
