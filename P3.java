@@ -4,7 +4,7 @@ public class P3 {
     {
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
-        int num=n;
+        
         for(int i=n;i>=1;i--)
         {
             if(i%2!=0)

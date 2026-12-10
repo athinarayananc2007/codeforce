@@ -59,6 +59,7 @@ public class P5 {
 
            
         }
+        sc.close();
 
     }
 }
