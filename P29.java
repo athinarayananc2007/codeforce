@@ -16,24 +16,28 @@ public class P29 {
             }
             for(int j=0;j<s;j++)
             {
+            
                 
                 if(j==s/2 && j!=0)
                 {
+                    int t=num;
                     for(int x=0;x<c;x++)
                     {
-                        sum=sum+2;
+                        sum=sum+t;
+                        t+=2;
                     }
-                    System.out.print(sum+"hi");
+                    System.out.print(sum+" ");
                     
                 }
                 else
                 {
                     sum=sum+num;
                     System.out.print(num+" ");
+                    num=num+2;
                     c++;
                     
                 }
-                num=num+2;
+                
                 
             }
             s=s+2;
