@@ -1,8 +1,10 @@
+
 import java.util.*;
 
 public class A831 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+
         int n = sc.nextInt();
         int[] a = new int[n];
 
@@ -10,37 +12,27 @@ public class A831 {
             a[i] = sc.nextInt();
         }
 
-        int max = a[0];
-        int x = 0;
+        int i = 1;
 
-        for (int i = 1; i < n; i++) {
-            if (max < a[i]) {
-                max = a[i];
-                x = i;
-            }
+        
+        while (i < n && a[i] > a[i-1]) {
+            i++;
         }
 
-        int c1 = 1;
-        int c2 = 1;
-
-        for (int j = 1; j <= x; j++) {
-            if (a[j] < a[j - 1]) {
-                c1 = 0;
-                break;
-            }
+        
+        while (i < n && a[i] == a[i-1]) {
+            i++;
         }
 
-        for (int j = x + 1; j < n; j++) {
-            if (a[j] >= a[j - 1]) {
-                c2 = 0;
-                break;
-            }
+        
+        while (i < n && a[i] < a[i-1]) {
+            i++;
         }
 
-        if (c1 == 1 && c2 == 1) {
-            System.out.print("YES");
+        if (i == n) {
+            System.out.println("YES");
         } else {
-            System.out.print("NO");
+            System.out.println("NO");
         }
     }
 }
